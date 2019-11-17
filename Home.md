@@ -23,4 +23,6 @@ SEIDENBERG SCHOOL OF COMPUTER SCIENCE AND INFORMATION SYSTEMS
 [Sprint 2](https://docs.google.com/document/d/1edwc_QqjU7E-KVmCQMnUgvUR2MZk9ZdFVaFxgHBKxHI/edit?ts=5dd1ca58)
 
 ## Deliverable 
+[Deliverable 1](https://docs.google.com/presentation/d/1dMxDqTiPzFBl4-Tmr_WBLrbgXi6stjM199eGB4WeLh8/edit#slide=id.p)
+
 [Deliverable 2](https://docs.google.com/presentation/d/1ltr0ZLsUw2yxjHLITAoI31hXX9mW4PJ6qKB8BpsPaQk/edit#slide=id.p)
