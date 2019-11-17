@@ -1,0 +1,1 @@
+This app is designed to make it easier for you to sign a contract.
