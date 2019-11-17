@@ -1,6 +1,6 @@
 
 ## Contract Maker
-### This is Pace University Graduate Program - New York City
+### Pace University Graduate Program - New York City
 ### SEIDENBERG SCHOOL OF COMPUTER SCIENCE AND INFORMATION SYSTEMS
 
 ## Team 3
