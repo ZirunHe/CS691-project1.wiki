@@ -19,4 +19,5 @@ SEIDENBERG SCHOOL OF COMPUTER SCIENCE AND INFORMATION SYSTEMS
 
 ## Sprint
 [Sprint 1](https://docs.google.com/document/d/12gqPNdfG5m8duw2nL40HYK5WCFyDXGDPycdHagd1SAA/edit)
+
 [Sprint 2](https://docs.google.com/document/d/1edwc_QqjU7E-KVmCQMnUgvUR2MZk9ZdFVaFxgHBKxHI/edit?ts=5dd1ca58)
