@@ -17,6 +17,9 @@ SEIDENBERG SCHOOL OF COMPUTER SCIENCE AND INFORMATION SYSTEMS
 ## Product Backlog
 [Product Backlog 2](https://docs.google.com/document/d/1Lr4VWiJFp2OHM3EfWPtnwJvITzUTO8jsO7h5h5r8YIU)
 
+## User Stories
+[User Stories](https://docs.google.com/document/d/1sDL-mrneat8HJANjbNdDVaqZpXCljfSlItt1r-OZ6P4/edit)
+
 ## Sprint
 [Sprint 1](https://docs.google.com/document/d/12gqPNdfG5m8duw2nL40HYK5WCFyDXGDPycdHagd1SAA/edit)
 
