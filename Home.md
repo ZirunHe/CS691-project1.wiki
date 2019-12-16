@@ -7,9 +7,9 @@ SEIDENBERG SCHOOL OF COMPUTER SCIENCE AND INFORMATION SYSTEMS
 ## Team 3
 ### members:
 ### Zirun He(zh47675w@pace.edu)![Zirun He](http://webpage.pace.edu/zh47675w/Test/111.jpg)
-### Jia Guo(jg49519n@pace.edu)
-### Erli Wang(ew73683n@pace.edu)
-### Will Norales(wn96695n@pace.edu)
+### Jia Guo(jg49519n@pace.edu)![Jia Guo](http://webpage.pace.edu/zh47675w/Test/Jia.jpg)
+### Erli Wang(ew73683n@pace.edu)![Erli Wang](http://webpage.pace.edu/zh47675w/Test/Erli.jpg)
+### Will Norales(wn96695n@pace.edu)![Will](http://webpage.pace.edu/zh47675w/Test/will.jpg)
 
 ## Application Description
  This app is designed to make it easier for you to sign a contract. The Contract Maker application can make users create, modify, and sign their contracts anytime, anywhere. Users can save the contract templates they created and their signatures in our database.
