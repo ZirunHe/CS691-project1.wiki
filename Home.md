@@ -6,7 +6,7 @@ SEIDENBERG SCHOOL OF COMPUTER SCIENCE AND INFORMATION SYSTEMS
 
 ## Team 3
 ### members:
-### Zirun He(zh47675w@pace.edu)
+### Zirun He(zh47675w@pace.edu)![Zirun He](http://webpage.pace.edu/zh47675w/Test/111.jpg)
 ### Jia Guo(jg49519n@pace.edu)
 ### Erli Wang(ew73683n@pace.edu)
 ### Will Norales(wn96695n@pace.edu)
