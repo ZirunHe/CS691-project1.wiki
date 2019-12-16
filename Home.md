@@ -32,11 +32,16 @@ SEIDENBERG SCHOOL OF COMPUTER SCIENCE AND INFORMATION SYSTEMS
 
 ## Communication
 Slack
+
 Jira
+
 Whatsapp
+
 Gmail
 
 ## Program Language, tools
 C#
+
 Amazon cloud aws
+
 sql
