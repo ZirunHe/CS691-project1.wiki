@@ -29,3 +29,14 @@ SEIDENBERG SCHOOL OF COMPUTER SCIENCE AND INFORMATION SYSTEMS
 [Deliverable 1](https://docs.google.com/presentation/d/1dMxDqTiPzFBl4-Tmr_WBLrbgXi6stjM199eGB4WeLh8/edit#slide=id.p)
 
 [Deliverable 2](https://docs.google.com/presentation/d/1ltr0ZLsUw2yxjHLITAoI31hXX9mW4PJ6qKB8BpsPaQk/edit#slide=id.p)
+
+## Communication
+Slack
+Jira
+Whatsapp
+Gmail
+
+## Program Language, tools
+C#
+Amazon cloud aws
+sql
