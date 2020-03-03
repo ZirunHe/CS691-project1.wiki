@@ -14,18 +14,21 @@ SEIDENBERG SCHOOL OF COMPUTER SCIENCE AND INFORMATION SYSTEMS
 ## Application Description
  This app is designed to make it easier for you to sign a contract. The Contract Maker application can make users create, modify, and sign their contracts anytime, anywhere. Users can save the contract templates they created and their signatures in our database.
 
-## Product Backlog
+## Product Backlog (semester 1)
 [Product Backlog 2](https://docs.google.com/document/d/1Lr4VWiJFp2OHM3EfWPtnwJvITzUTO8jsO7h5h5r8YIU)
 
 ## User Stories
 [User Stories](https://docs.google.com/document/d/1sDL-mrneat8HJANjbNdDVaqZpXCljfSlItt1r-OZ6P4/edit)
 
-## Sprint
+## Sprint (semester 1)
 [Sprint 1](https://docs.google.com/document/d/12gqPNdfG5m8duw2nL40HYK5WCFyDXGDPycdHagd1SAA/edit)
 
 [Sprint 2](https://docs.google.com/document/d/1edwc_QqjU7E-KVmCQMnUgvUR2MZk9ZdFVaFxgHBKxHI/edit?ts=5dd1ca58)
 
-## Deliverable 
+## Sprint (semester 2)
+
+
+## Deliverable (semester 1)
 [Deliverable 1](https://docs.google.com/presentation/d/1dMxDqTiPzFBl4-Tmr_WBLrbgXi6stjM199eGB4WeLh8/edit#slide=id.p)
 
 [Deliverable 2](https://docs.google.com/presentation/d/1ltr0ZLsUw2yxjHLITAoI31hXX9mW4PJ6qKB8BpsPaQk/edit#slide=id.p)
