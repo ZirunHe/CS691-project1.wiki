@@ -33,6 +33,9 @@ SEIDENBERG SCHOOL OF COMPUTER SCIENCE AND INFORMATION SYSTEMS
 
 [Deliverable 2](https://docs.google.com/presentation/d/1ltr0ZLsUw2yxjHLITAoI31hXX9mW4PJ6qKB8BpsPaQk/edit#slide=id.p)
 
+## Deliverable (semester 2)
+[Deliverable 1](https://docs.google.com/presentation/d/1-wQsqLGdLJsQUtgwFCpTCM87cYUTspPBZYAgKDZ7tU8/edit#slide=id.p1)
+
 ## Technical Paper
 [(User Manual)](https://drive.google.com/open?id=1uR3Zpy3FM2x0kSZa6c4nzwPL3MCVj4GM)
 
