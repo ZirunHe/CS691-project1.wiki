@@ -33,6 +33,8 @@ SEIDENBERG SCHOOL OF COMPUTER SCIENCE AND INFORMATION SYSTEMS
 
 [Deliverable 2](https://docs.google.com/presentation/d/1ltr0ZLsUw2yxjHLITAoI31hXX9mW4PJ6qKB8BpsPaQk/edit#slide=id.p)
 
+[Deliverable 4](https://docs.google.com/presentation/d/1W5f1KXNbWr0Nkb8qHLop1N2Gx9JlB-RgrjllJBYb47A/edit)
+
 ## Deliverable (semester 2)
 [Deliverable 1](https://docs.google.com/presentation/d/1-wQsqLGdLJsQUtgwFCpTCM87cYUTspPBZYAgKDZ7tU8/edit#slide=id.p1)
 
